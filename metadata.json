@@ -1,0 +1,8 @@
+{
+  "name": "Kungey Heritage - Premium Horse Riding Club",
+  "description": "Premium equestrian tourism in Issyk-Kul, Kyrgyzstan. Exclusive horse riding tours through mountains and lake shores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
